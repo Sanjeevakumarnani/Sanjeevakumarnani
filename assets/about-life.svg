@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title">
 <title id="title">Hello, I'm Sanjeeva — about and interests</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10070D"/><stop offset="1" stop-color="#3B0D21"/></linearGradient>
   <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8F244E" stop-opacity=".2"/><stop offset=".5" stop-color="#F4B7CD"/><stop offset="1" stop-color="#8F244E" stop-opacity=".2"/></linearGradient>
   <style>text{font-family:Arial,sans-serif}.cream{fill:#FFF6F8}.pink{fill:#F08DB1}.muted{fill:#D5A8B7}.cap{font-size:12px;letter-spacing:2px}.body{font-size:14px}.small{font-size:11px}</style>
 </defs>
-<rect width="900" height="430" rx="25" fill="url(#bg)"/>
-<rect x="14" y="14" width="872" height="402" rx="20" fill="none" stroke="#8F244E"/>
+<rect width="900" height="600" rx="25" fill="url(#bg)"/>
+<rect x="14" y="14" width="872" height="572" rx="20" fill="none" stroke="#8F244E"/>
 <text x="34" y="44" class="cap pink">01 / ABOUT</text>
 <text x="34" y="104" font-family="Georgia,serif" font-size="38" class="cream">Hello, I’m Sanjeeva.</text>
 <path d="M34 121H855" stroke="url(#rule)" stroke-width="2"/>
@@ -29,5 +29,11 @@
 <text x="668" y="280" class="body cream">Build with purpose.</text>
 <text x="668" y="301" class="body cream">Learn by shipping.</text>
 <text x="668" y="322" class="body cream">Improve every version.</text>
-<text x="36" y="387" class="small pink">HYDERABAD, INDIA  ·  OPEN SOURCE  ·  HACKATHONS  ·  CONTINUOUS LEARNING</text>
+<text x="36" y="388" class="cap pink">SELECTED WORK</text>
+<text x="36" y="412" class="body cream">OmniRep · CrisisOps · EngramOps · SocioSports · MediKiosk+</text>
+<text x="36" y="440" class="body muted">Top 10 of 4,000+ ideas — HiDeathon 2025 · 23 public repositories</text>
+<text x="36" y="464" class="body muted">SocioSports Intern, ViranAI · Dec 2025 – Jun 2026 · EDP, Varun Motors · 2022 – 2023</text>
+<text x="36" y="492" class="body cream">Telling Telugu stories as @ssk_the_ai on YouTube &amp; Instagram</text>
+<path d="M34 516H855" stroke="url(#rule)" stroke-width="2"/>
+<text x="36" y="556" class="small pink">HYDERABAD, INDIA  ·  OPEN SOURCE  ·  HACKATHONS  ·  CONTINUOUS LEARNING</text>
 </svg>
