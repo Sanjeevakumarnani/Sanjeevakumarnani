@@ -1,6 +1,6 @@
 <div align="center">
 
-![Suguru Sanjeeva Kumar — Full-Stack Developer](./assets/hero.svg?v=6)
+![Suguru Sanjeeva Kumar — Full-Stack Developer](./assets/hero.svg?v=7)
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F08DB1&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;AI+%26+Software+Systems+Builder;Backend+%C2%B7+APIs+%C2%B7+Data+%C2%B7+Cloud;Telugu+Storyteller+%40ssk_the_ai" alt="Typing headline"/></a>
 
@@ -72,7 +72,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-@ssksanjeevakumar-B64670?style=for-the-badge&logo=instagram&logoColor=FFF6F8)](https://www.instagram.com/ssksanjeevakumar/)
 [![YouTube](https://img.shields.io/badge/YouTube-@ssk__the__ai-B64670?style=for-the-badge&logo=youtube&logoColor=FFF6F8)](https://www.youtube.com/@ssk_the_ai)
 
-![Profile footer](./assets/footer.svg?v=6)
+![Profile footer](./assets/footer.svg?v=7)
 
 <sub>Designed and maintained by Suguru Sanjeeva Kumar</sub>
 
