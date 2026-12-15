@@ -40,13 +40,13 @@
 
 <div align="center">
 
-<a href="https://github.com/Sanjeevakumarnani/OmniRep-PS64-INNOBLOCK"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=OmniRep-PS64-INNOBLOCK&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454" alt="OmniRep" width="49%"/></a>
-<a href="https://github.com/Sanjeevakumarnani/CrisisOps"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=CrisisOps&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454" alt="CrisisOps" width="49%"/></a>
+<a href="https://github.com/Sanjeevakumarnani/OmniRep-PS64-INNOBLOCK"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=OmniRep-PS64-INNOBLOCK&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454&v=20261215" alt="OmniRep" width="49%"/></a>
+<a href="https://github.com/Sanjeevakumarnani/CrisisOps"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=CrisisOps&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454&v=20261215" alt="CrisisOps" width="49%"/></a>
 
-<a href="https://github.com/Sanjeevakumarnani/EngramOps"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=EngramOps&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454" alt="EngramOps" width="49%"/></a>
-<a href="https://github.com/Sanjeevakumarnani/SocioSports"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=SocioSports&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454" alt="SocioSports" width="49%"/></a>
+<a href="https://github.com/Sanjeevakumarnani/EngramOps"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=EngramOps&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454&v=20261215" alt="EngramOps" width="49%"/></a>
+<a href="https://github.com/Sanjeevakumarnani/SocioSports"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=SocioSports&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454&v=20261215" alt="SocioSports" width="49%"/></a>
 
-<a href="https://github.com/Sanjeevakumarnani/smart-india-hackathon"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=smart-india-hackathon&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454" alt="MediKiosk+" width="49%"/></a>
+<a href="https://github.com/Sanjeevakumarnani/smart-india-hackathon"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Sanjeevakumarnani&repo=smart-india-hackathon&bg_color=0B0514&title_color=F08DB1&text_color=F5EEF8&icon_color=E52B70&border_color=3B1454&v=20261215" alt="MediKiosk+" width="49%"/></a>
 
 </div>
 
