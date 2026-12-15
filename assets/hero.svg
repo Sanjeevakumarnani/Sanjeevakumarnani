@@ -1,44 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
-<title id="title">Suguru Sanjeeva Kumar — developer profile</title>
-<desc id="desc">A dark burgundy and magenta profile banner with large editorial serif typography and a portrait frame on the right.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Suguru Sanjeeva Kumar — Full-Stack Developer</title>
+<desc id="desc">Dark neon glass profile banner with gradient name, orbiting avatar ring and achievement pills.</desc>
 <defs>
-  <linearGradient id="wine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10070D"/><stop offset=".48" stop-color="#260A18"/><stop offset="1" stop-color="#641334"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#E52B70" stop-opacity=".42"/><stop offset="1" stop-color="#E52B70" stop-opacity="0"/></radialGradient>
-  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7A1A40" stop-opacity=".15"/><stop offset=".52" stop-color="#F4B7CD"/><stop offset="1" stop-color="#7A1A40" stop-opacity=".12"/></linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#F4B7CD" stroke-opacity=".045"/></pattern>
-  <clipPath id="portraitClip"><ellipse cx="954" cy="247" rx="83" ry="123"/></clipPath>
+  <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F08DB1"/><stop offset=".38" stop-color="#E52B70"/>
+    <stop offset=".68" stop-color="#A855F7"/><stop offset="1" stop-color="#22D3EE"/>
+    <animate attributeName="x1" values="0;.25;0" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="1;1.25;1" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E52B70"/><stop offset=".55" stop-color="#A855F7"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <radialGradient id="blobPink"><stop stop-color="#E52B70" stop-opacity=".5"/><stop offset="1" stop-color="#E52B70" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blobViolet"><stop stop-color="#7C3AED" stop-opacity=".45"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blobCyan"><stop stop-color="#22D3EE" stop-opacity=".32"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#A855F7" stroke-opacity=".07"/></pattern>
+  <clipPath id="avatarClip"><circle cx="972" cy="208" r="102"/></clipPath>
+  <style>
+    .fade{animation:fadeUp .9s ease backwards}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .particle{animation:floaty 6s ease-in-out infinite alternate}
+    @keyframes floaty{from{transform:translateY(0);opacity:.25}to{transform:translateY(-18px);opacity:.9}}
+    text{font-family:Arial, Helvetica, sans-serif}
+  </style>
 </defs>
-<rect width="1200" height="500" rx="26" fill="url(#wine)"/>
-<rect width="1200" height="500" rx="26" fill="url(#grid)"/>
-<ellipse cx="960" cy="250" rx="285" ry="275" fill="url(#glow)"/>
-<rect x="15" y="15" width="1170" height="470" rx="20" fill="none" stroke="#8F244E" stroke-opacity=".9"/>
-<path d="M38 36H1162" stroke="url(#rule)" stroke-width="1.5"/>
-<g font-family="Arial, Helvetica, sans-serif">
-  <text x="54" y="67" font-family="monospace" font-size="12" letter-spacing="3" fill="#F08DB1">S K / DEVELOPER PROFILE</text>
-  <text x="1144" y="67" font-family="monospace" font-size="11" letter-spacing="1" text-anchor="end" fill="#E8B7C8">HYDERABAD · INDIA</text>
-  <text x="54" y="169" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#FFF6F8">Suguru Sanjeeva</text>
-  <text x="54" y="241" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#FFE0EB">Kumar.</text>
-  <path d="M57 264H650" stroke="url(#rule)" stroke-width="2"/>
-  <text x="58" y="298" font-family="monospace" font-size="13" letter-spacing="1.1" fill="#FFF6F8">FULL-STACK DEVELOPER  ·  AI &amp; SOFTWARE SYSTEMS</text>
-  <text x="58" y="328" font-size="16" fill="#EAC8D3">I turn ideas into useful, deployable software.</text>
-  <text x="58" y="379" font-family="monospace" font-size="11" letter-spacing="1.5" fill="#F08DB1">BUILDING  /  TESTING  /  SHIPPING  /  LEARNING</text>
-  <text x="58" y="432" font-family="monospace" font-size="11" letter-spacing="1.1" fill="#F8D9E4">PYTHON · TYPESCRIPT · REACT · FASTAPI · POSTGRESQL · KOTLIN</text>
+<rect width="1200" height="440" rx="26" fill="#07030F"/>
+<rect width="1200" height="440" rx="26" fill="url(#grid)"/>
+<ellipse cx="1010" cy="60" rx="380" ry="300" fill="url(#blobPink)"><animate attributeName="cx" values="1010;950;1010" dur="11s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;1;.8" dur="7s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="120" cy="420" rx="420" ry="300" fill="url(#blobViolet)"><animate attributeName="cx" values="120;190;120" dur="13s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="560" cy="20" rx="300" ry="200" fill="url(#blobCyan)"><animate attributeName="opacity" values=".6;1;.6" dur="9s" repeatCount="indefinite"/></ellipse>
+<g>
+  <circle class="particle" cx="140" cy="110" r="2.4" fill="#F08DB1"/>
+  <circle class="particle" cx="330" cy="70" r="1.8" fill="#A855F7" style="animation-delay:.9s"/>
+  <circle class="particle" cx="620" cy="120" r="2.1" fill="#22D3EE" style="animation-delay:1.7s"/>
+  <circle class="particle" cx="720" cy="340" r="1.7" fill="#F08DB1" style="animation-delay:.5s"/>
+  <circle class="particle" cx="90" cy="300" r="2" fill="#22D3EE" style="animation-delay:2.3s"/>
+  <circle class="particle" cx="480" cy="380" r="1.6" fill="#A855F7" style="animation-delay:3s"/>
+  <circle class="particle" cx="1120" cy="370" r="2.2" fill="#F08DB1" style="animation-delay:1.3s"/>
+  <circle class="particle" cx="820" cy="70" r="1.5" fill="#E52B70" style="animation-delay:2.7s"/>
 </g>
-<g fill="none" stroke-linecap="round">
-  <ellipse cx="954" cy="247" rx="143" ry="172" stroke="#9D2855" stroke-width="1.5"/>
-  <ellipse cx="954" cy="247" rx="119" ry="153" stroke="#F08DB1" stroke-opacity=".7" stroke-dasharray="2 9"/>
-  <ellipse cx="954" cy="247" rx="166" ry="68" stroke="#F4B7CD" stroke-opacity=".65" transform="rotate(-30 954 247)"/>
-  <ellipse cx="954" cy="247" rx="166" ry="68" stroke="#E52B70" stroke-opacity=".7" transform="rotate(30 954 247)"/>
+<rect x="14" y="14" width="1172" height="412" rx="20" fill="none" stroke="url(#ringGrad)" stroke-opacity=".55"/>
+<g>
+  <text class="fade" x="64" y="104" font-family="monospace" font-size="15" letter-spacing="4" fill="#F08DB1">HELLO WORLD, I'M</text>
+  <text class="fade" style="animation-delay:.15s" x="60" y="186" font-size="82" font-weight="800" fill="url(#nameGrad)">Sanjeeva Kumar</text>
+  <text class="fade" style="animation-delay:.3s" x="64" y="228" font-size="19" fill="#C4B5D9">Suguru Sanjeeva Kumar · CSE @ Geethanjali College · Hyderabad, India</text>
+  <g class="fade" style="animation-delay:.45s" font-size="14" fill="#F5EEF8">
+    <rect x="64" y="262" width="238" height="38" rx="19" fill="#FFFFFF" fill-opacity=".06" stroke="#A855F7" stroke-opacity=".6"/>
+    <circle cx="88" cy="281" r="5" fill="#E52B70"/><text x="104" y="286">Top 10 · HiDeathon 2025</text>
+    <rect x="318" y="262" width="196" height="38" rx="19" fill="#FFFFFF" fill-opacity=".06" stroke="#A855F7" stroke-opacity=".6"/>
+    <circle cx="342" cy="281" r="5" fill="#A855F7"/><text x="358" y="286">23 Public Repos</text>
+    <rect x="530" y="262" width="212" height="38" rx="19" fill="#FFFFFF" fill-opacity=".06" stroke="#22D3EE" stroke-opacity=".6"/>
+    <circle cx="554" cy="281" r="5" fill="#22D3EE"/><text x="570" y="286">359 Contributions</text>
+  </g>
+  <text class="fade" style="animation-delay:.6s" x="64" y="352" font-family="monospace" font-size="13" letter-spacing="2" fill="#8B7FA8">BUILD WITH PURPOSE · LEARN BY SHIPPING · IMPROVE EVERY VERSION</text>
 </g>
-<ellipse cx="954" cy="247" rx="91" ry="132" fill="#260A18" stroke="#F4B7CD" stroke-width="3"/>
-<text x="954" y="260" font-family="Georgia,serif" font-size="46" text-anchor="middle" fill="#F4B7CD">SK</text>
-<image x="871" y="124" width="166" height="246" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitClip)" href="https://avatars.githubusercontent.com/u/116718575?v=4" xlink:href="https://avatars.githubusercontent.com/u/116718575?v=4"/>
-<ellipse cx="954" cy="247" rx="83" ry="123" fill="none" stroke="#FFE0EB" stroke-width="2"/>
-<g font-family="monospace" font-size="10" letter-spacing="1.2" fill="#F08DB1">
-  <text x="754" y="107">01 / DESIGN</text>
-  <text x="1050" y="398">02 / BUILD</text>
-  <text x="756" y="413">03 / ITERATE</text>
+<g>
+  <circle cx="972" cy="208" r="128" fill="url(#blobPink)" opacity=".55"/>
+  <g><animateTransform attributeName="transform" type="rotate" from="0 972 208" to="360 972 208" dur="26s" repeatCount="indefinite"/>
+    <circle cx="972" cy="208" r="122" fill="none" stroke="url(#ringGrad)" stroke-width="2.5" stroke-dasharray="4 10" stroke-linecap="round"/>
+    <circle cx="1094" cy="208" r="6" fill="#22D3EE"/>
+    <circle cx="850" cy="208" r="4.5" fill="#E52B70"/>
+  </g>
+  <g><animateTransform attributeName="transform" type="rotate" from="360 972 208" to="0 972 208" dur="40s" repeatCount="indefinite"/>
+    <ellipse cx="972" cy="208" rx="148" ry="58" fill="none" stroke="#A855F7" stroke-opacity=".55" transform="rotate(-24 972 208)"/>
+    <circle cx="1120" cy="208" r="4" fill="#A855F7"/>
+  </g>
+  <circle cx="972" cy="208" r="106" fill="#0B0514" stroke="url(#ringGrad)" stroke-width="4"/>
+  <text x="972" y="226" font-size="52" font-weight="800" text-anchor="middle" fill="#F08DB1">SK</text>
+  <image x="870" y="106" width="204" height="204" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)" href="https://avatars.githubusercontent.com/u/116718575?v=4" xlink:href="https://avatars.githubusercontent.com/u/116718575?v=4"/>
 </g>
-<path d="M38 464H1162" stroke="#8F244E" stroke-width="1"/>
 </svg>

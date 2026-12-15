@@ -2,25 +2,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title">
 <title id="title">Hello, I'm Sanjeeva — about and interests</title>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10070D"/><stop offset="1" stop-color="#3B0D21"/></linearGradient>
-  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8F244E" stop-opacity=".2"/><stop offset=".5" stop-color="#F4B7CD"/><stop offset="1" stop-color="#8F244E" stop-opacity=".2"/></linearGradient>
-  <style>text{font-family:Arial,sans-serif}.cream{fill:#FFF6F8}.pink{fill:#F08DB1}.muted{fill:#D5A8B7}.cap{font-size:12px;letter-spacing:2px}.body{font-size:14px}.small{font-size:11px}</style>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10070D"><animate attributeName="stop-color" values="#10070D;#1D0813;#10070D" dur="9s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#3B0D21"><animate attributeName="stop-color" values="#3B0D21;#57142F;#3B0D21" dur="9s" repeatCount="indefinite"/></stop></linearGradient>
+  <linearGradient id="rule" x1="-1" y1="0" x2="0" y2="0"><stop stop-color="#8F244E" stop-opacity=".2"/><stop offset=".5" stop-color="#F4B7CD"/><stop offset="1" stop-color="#8F244E" stop-opacity=".2"/><animate attributeName="x1" values="-1;1" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <style>
+    text{font-family:Arial,sans-serif}.cream{fill:#FFF6F8}.pink{fill:#F08DB1}.muted{fill:#D5A8B7}.cap{font-size:12px;letter-spacing:2px}.body{font-size:14px}.small{font-size:11px}
+    .fade{animation:fadeUp .8s ease backwards}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  </style>
 </defs>
 <rect width="900" height="600" rx="25" fill="url(#bg)"/>
-<rect x="14" y="14" width="872" height="572" rx="20" fill="none" stroke="#8F244E"/>
+<rect x="14" y="14" width="872" height="572" rx="20" fill="none" stroke="#8F244E"><animate attributeName="stroke-opacity" values=".55;1;.55" dur="4.5s" repeatCount="indefinite"/></rect>
 <text x="34" y="44" class="cap pink">01 / ABOUT</text>
-<text x="34" y="104" font-family="Georgia,serif" font-size="38" class="cream">Hello, I’m Sanjeeva.</text>
+<circle cx="852" cy="40" r="4" fill="#E52B70"><animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/></circle>
+<text class="fade cream" x="34" y="104" font-family="Georgia,serif" font-size="38">Hello, I’m Sanjeeva.</text>
 <path d="M34 121H855" stroke="url(#rule)" stroke-width="2"/>
+<g class="fade" style="animation-delay:.15s">
 <text x="36" y="164" class="body muted">Computer Science student and developer focused on building</text>
 <text x="36" y="187" class="body muted">real applications — from the first prototype to deployment.</text>
 <text x="36" y="210" class="body muted">I enjoy AI-enabled products, backend systems, full-stack web</text>
 <text x="36" y="233" class="body muted">development, Android projects and practical problem solving.</text>
-<text x="36" y="276" class="cap pink">WHAT I LIKE BUILDING</text>
-<g>
+</g>
+<text class="fade cap pink" style="animation-delay:.3s" x="36" y="276">WHAT I LIKE BUILDING</text>
+<g class="fade" style="animation-delay:.4s">
   <rect x="34" y="292" width="188" height="55" rx="10" fill="#260A18" stroke="#8F244E"/><text x="48" y="315" class="body cream">AI Products</text><text x="48" y="333" class="small muted">Useful, explainable tools</text>
   <rect x="235" y="292" width="188" height="55" rx="10" fill="#260A18" stroke="#8F244E"/><text x="249" y="315" class="body cream">Backend Systems</text><text x="249" y="333" class="small muted">APIs, data and reliability</text>
   <rect x="436" y="292" width="188" height="55" rx="10" fill="#260A18" stroke="#8F244E"/><text x="450" y="315" class="body cream">Web &amp; Mobile</text><text x="450" y="333" class="small muted">Interfaces people can use</text>
 </g>
+<g class="fade" style="animation-delay:.5s">
 <rect x="648" y="145" width="207" height="215" rx="15" fill="#200815" stroke="#AA315F"/>
 <text x="668" y="174" class="cap pink">CURRENT CHAPTER</text>
 <text x="668" y="212" font-family="Georgia,serif" font-size="26" class="cream">CSE</text>
@@ -29,11 +37,14 @@
 <text x="668" y="280" class="body cream">Build with purpose.</text>
 <text x="668" y="301" class="body cream">Learn by shipping.</text>
 <text x="668" y="322" class="body cream">Improve every version.</text>
-<text x="36" y="388" class="cap pink">SELECTED WORK</text>
+</g>
+<text class="fade cap pink" style="animation-delay:.6s" x="36" y="388">SELECTED WORK</text>
+<g class="fade" style="animation-delay:.7s">
 <text x="36" y="412" class="body cream">OmniRep · CrisisOps · EngramOps · SocioSports · MediKiosk+</text>
 <text x="36" y="440" class="body muted">Top 10 of 4,000+ ideas — HiDeathon 2025 · 23 public repositories</text>
 <text x="36" y="464" class="body muted">SocioSports Intern, ViranAI · Dec 2025 – Jun 2026 · EDP, Varun Motors · 2022 – 2023</text>
 <text x="36" y="492" class="body cream">Telling Telugu stories as @ssk_the_ai on YouTube &amp; Instagram</text>
+</g>
 <path d="M34 516H855" stroke="url(#rule)" stroke-width="2"/>
 <text x="36" y="556" class="small pink">HYDERABAD, INDIA  ·  OPEN SOURCE  ·  HACKATHONS  ·  CONTINUOUS LEARNING</text>
 </svg>

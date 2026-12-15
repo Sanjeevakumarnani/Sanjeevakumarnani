@@ -3,12 +3,20 @@
 <title id="title">Developer identity card and profile information</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10070D"/><stop offset="1" stop-color="#3E0C23"/></linearGradient>
-  <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#AA315F"/><stop offset=".5" stop-color="#FFE0EB"/><stop offset="1" stop-color="#AA315F"/></linearGradient>
-  <style>text{font-family:Arial,sans-serif}.cream{fill:#FFF6F8}.pink{fill:#F08DB1}.muted{fill:#D5A8B7}.cap{font-size:12px;letter-spacing:2px}.small{font-size:11px}.mono{font-family:monospace}</style>
+  <linearGradient id="foil" x1="-1" y1="0" x2="0" y2="0"><stop stop-color="#AA315F"/><stop offset=".5" stop-color="#FFE0EB"/><stop offset="1" stop-color="#AA315F"/><animate attributeName="x1" values="-1;1" dur="3.5s" repeatCount="indefinite"/><animate attributeName="x2" values="0;2" dur="3.5s" repeatCount="indefinite"/></linearGradient>
+  <style>
+    text{font-family:Arial,sans-serif}.cream{fill:#FFF6F8}.pink{fill:#F08DB1}.muted{fill:#D5A8B7}.cap{font-size:12px;letter-spacing:2px}.small{font-size:11px}.mono{font-family:monospace}
+    .swing{transform-origin:235px 58px;animation:swing 5.5s ease-in-out infinite alternate}
+    @keyframes swing{from{transform:rotate(-2.4deg)}to{transform:rotate(2.4deg)}}
+    .fade{animation:fadeUp .8s ease backwards}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  </style>
 </defs>
-<rect width="900" height="410" rx="25" fill="url(#bg)"/><rect x="14" y="14" width="872" height="382" rx="20" fill="none" stroke="#8F244E"/>
+<rect width="900" height="410" rx="25" fill="url(#bg)"/><rect x="14" y="14" width="872" height="382" rx="20" fill="none" stroke="#8F244E"><animate attributeName="stroke-opacity" values=".55;1;.55" dur="4.5s" repeatCount="indefinite"/></rect>
 <text x="34" y="44" class="cap pink">03 / DEVELOPER ID</text>
-<g transform="rotate(-2 235 220)">
+<g class="swing">
+  <path d="M235 58 L150 96 M235 58 L320 96" stroke="#F08DB1" stroke-width="3" fill="none"/>
+  <rect x="218" y="50" width="34" height="16" rx="5" fill="#8F244E" stroke="#F08DB1"/>
   <rect x="74" y="90" width="300" height="242" rx="18" fill="#F5DDE6" stroke="#F08DB1" stroke-width="2"/>
   <rect x="91" y="107" width="105" height="140" rx="10" fill="#3D0B21"/>
   <circle cx="143" cy="152" r="24" fill="#F08DB1" opacity=".8"/><path d="M108 222Q111 178 143 178Q175 178 179 222" fill="#F08DB1" opacity=".8"/>
@@ -21,11 +29,17 @@
   <g fill="#FFF6F8"><path d="M101 265h3v24h-3zm8 0h6v24h-6zm12 0h2v24h-2zm7 0h5v24h-5zm10 0h2v24h-2zm7 0h6v24h-6zm12 0h3v24h-3zm8 0h7v24h-7zm13 0h2v24h-2zm7 0h5v24h-5zm10 0h3v24h-3zm9 0h6v24h-6zm12 0h2v24h-2zm7 0h5v24h-5zm10 0h2v24h-2zm8 0h7v24h-7zm13 0h2v24h-2zm8 0h6v24h-6zm12 0h3v24h-3zm8 0h4v24h-4z"/></g>
   <rect x="91" y="302" width="265" height="8" rx="4" fill="url(#foil)"/>
 </g>
+<g class="fade" style="animation-delay:.2s">
 <rect x="430" y="98" width="365" height="70" rx="12" fill="#210815" stroke="#8F244E"/>
 <text x="450" y="124" class="small muted">IDENTITY</text><text x="450" y="151" class="cream" font-size="20">Sanjeeva Kumar</text>
+</g>
+<g class="fade" style="animation-delay:.35s">
 <rect x="430" y="185" width="365" height="70" rx="12" fill="#210815" stroke="#8F244E"/>
 <text x="450" y="211" class="small muted">FOCUS</text><text x="450" y="238" class="cream" font-size="19">Full-Stack · AI · Backend</text>
+</g>
+<g class="fade" style="animation-delay:.5s">
 <rect x="430" y="272" width="365" height="59" rx="12" fill="#210815" stroke="#8F244E"/>
 <text x="450" y="295" class="small muted">PUBLIC PROFILE</text><text x="450" y="317" class="pink" font-family="monospace" font-size="13">github.com/Sanjeevakumarnani</text>
-<text x="34" y="373" class="small muted">No inflated counters or unverified metrics — just the work and the builder.</text>
+</g>
+<text x="34" y="373" class="small muted">Real numbers, live from GitHub below — nothing inflated.</text>
 </svg>

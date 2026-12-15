@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450" role="img" aria-labelledby="title">
+<title id="title">About Sanjeeva — code window</title>
+<defs>
+  <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E52B70"/><stop offset=".55" stop-color="#A855F7"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <radialGradient id="glowV"><stop stop-color="#7C3AED" stop-opacity=".28"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <style>
+    text{font-family:'Fira Code', Consolas, monospace}
+    .ln{fill:#4B3A63;font-size:13px}
+    .kw{fill:#E879F9}.var{fill:#22D3EE}.prop{fill:#F08DB1}.str{fill:#7EE8A2}.pun{fill:#8B7FA8}.com{fill:#5E4B7A}
+    .fade{animation:fadeUp .8s ease backwards}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    .cursor{animation:blink 1.05s steps(1) infinite}
+    @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+  </style>
+</defs>
+<rect width="900" height="450" rx="22" fill="#07030F"/>
+<ellipse cx="820" cy="40" rx="320" ry="220" fill="url(#glowV)"/>
+<rect x="10" y="10" width="880" height="430" rx="18" fill="#0D0618" fill-opacity=".92" stroke="url(#borderGrad)" stroke-width="1.6"/>
+<path d="M10 58H890" stroke="#2A1545" stroke-width="1.4"/>
+<circle cx="38" cy="34" r="7" fill="#E52B70"/>
+<circle cx="62" cy="34" r="7" fill="#A855F7"/>
+<circle cx="86" cy="34" r="7" fill="#22D3EE"/>
+<text x="450" y="40" text-anchor="middle" font-size="13" fill="#8B7FA8">sanjeeva.js — ~/profile</text>
+<text x="862" y="40" text-anchor="end" font-size="12" fill="#4B3A63">UTF-8 · JS</text>
+<g font-size="15.5">
+  <g class="fade" style="animation-delay:.1s">
+    <text class="ln" x="34" y="96">1</text>
+    <text x="66" y="96"><tspan class="kw">const</tspan><tspan class="var"> sanjeeva</tspan><tspan class="pun"> = {</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.22s">
+    <text class="ln" x="28" y="124">2</text>
+    <text x="66" y="124"><tspan class="prop">  name</tspan><tspan class="pun">:</tspan><tspan class="str"> 'Suguru Sanjeeva Kumar'</tspan><tspan class="pun">,</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.34s">
+    <text class="ln" x="28" y="152">3</text>
+    <text x="66" y="152"><tspan class="prop">  role</tspan><tspan class="pun">:</tspan><tspan class="str"> 'Full-Stack Developer'</tspan><tspan class="pun">,</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.46s">
+    <text class="ln" x="28" y="180">4</text>
+    <text x="66" y="180"><tspan class="prop">  college</tspan><tspan class="pun">:</tspan><tspan class="str"> 'Geethanjali College of Engg. &amp; Tech.'</tspan><tspan class="pun">,</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.58s">
+    <text class="ln" x="28" y="208">5</text>
+    <text x="66" y="208"><tspan class="prop">  degree</tspan><tspan class="pun">:</tspan><tspan class="str"> 'B.Tech CSE (Lateral Entry) · Diploma CSE'</tspan><tspan class="pun">,</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.7s">
+    <text class="ln" x="28" y="236">6</text>
+    <text x="66" y="236"><tspan class="prop">  stack</tspan><tspan class="pun">: [</tspan><tspan class="str">'Python'</tspan><tspan class="pun">, </tspan><tspan class="str">'TypeScript'</tspan><tspan class="pun">, </tspan><tspan class="str">'React'</tspan><tspan class="pun">, </tspan><tspan class="str">'FastAPI'</tspan><tspan class="pun">],</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.82s">
+    <text class="ln" x="28" y="264">7</text>
+    <text x="66" y="264"><tspan class="prop">  building</tspan><tspan class="pun">: [</tspan><tspan class="str">'OmniRep'</tspan><tspan class="pun">, </tspan><tspan class="str">'CrisisOps'</tspan><tspan class="pun">, </tspan><tspan class="str">'EngramOps'</tspan><tspan class="pun">],</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.94s">
+    <text class="ln" x="28" y="292">8</text>
+    <text x="66" y="292"><tspan class="prop">  achievement</tspan><tspan class="pun">:</tspan><tspan class="str"> 'Top 10 of 4,000+ ideas — HiDeathon 2025'</tspan><tspan class="pun">,</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:1.06s">
+    <text class="ln" x="28" y="320">9</text>
+    <text x="66" y="320"><tspan class="prop">  experience</tspan><tspan class="pun">:</tspan><tspan class="str"> 'SocioSports Intern @ ViranAI'</tspan><tspan class="pun">,</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:1.18s">
+    <text class="ln" x="22" y="348">10</text>
+    <text x="66" y="348"><tspan class="prop">  creator</tspan><tspan class="pun">:</tspan><tspan class="str"> 'Telugu stories as @ssk_the_ai'</tspan><tspan class="pun">,</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:1.3s">
+    <text class="ln" x="22" y="376">11</text>
+    <text x="66" y="376"><tspan class="prop">  motto</tspan><tspan class="pun">:</tspan><tspan class="str"> 'Build with purpose. Learn by shipping.'</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:1.42s">
+    <text class="ln" x="22" y="404">12</text>
+    <text x="66" y="404"><tspan class="pun">};</tspan></text>
+    <text x="120" y="404"><tspan class="var">sanjeeva</tspan><tspan class="pun">.</tspan><tspan class="kw">build</tspan><tspan class="pun">();</tspan></text>
+    <rect class="cursor" x="292" y="390" width="10" height="18" fill="#F08DB1"/>
+  </g>
+</g>
+</svg>
