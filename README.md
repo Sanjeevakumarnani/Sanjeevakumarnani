@@ -2,19 +2,18 @@
 
 ![Suguru Sanjeeva Kumar — Full-Stack Developer](./assets/hero.svg?v=7)
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F08DB1&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;AI+%26+Software+Systems+Builder;Backend+%C2%B7+APIs+%C2%B7+Data+%C2%B7+Cloud;Telugu+Storyteller+%40ssk_the_ai" alt="Typing headline"/></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=F08DB1&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;AI+%26+Software+Systems+Builder;Backend+%C2%B7+APIs+%C2%B7+Data+%C2%B7+Cloud;Open+Source+%C2%B7+Hackathons+%C2%B7+Building+in+Public" alt="Typing headline"/></a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-8F244E?style=for-the-badge&logo=github&logoColor=FFF6F8)](https://github.com/Sanjeevakumarnani)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8F244E?style=for-the-badge&logo=linkedin&logoColor=FFF6F8)](https://www.linkedin.com/in/ssksanjeevakumar/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=FFF6F8)](https://www.ssksanjeevakumar.in)
 [![Instagram](https://img.shields.io/badge/Instagram-@ssksanjeevakumar-B64670?style=for-the-badge&logo=instagram&logoColor=FFF6F8)](https://www.instagram.com/ssksanjeevakumar/)
-[![YouTube](https://img.shields.io/badge/YouTube-@ssk__the__ai-B64670?style=for-the-badge&logo=youtube&logoColor=FFF6F8)](https://www.youtube.com/@ssk_the_ai)
 [![Email](https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=FFF6F8)](mailto:ssksanjeevakumar198@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=Sanjeevakumarnani&color=8F244E&style=for-the-badge&label=Profile+views)
 
 </div>
 
-![About Sanjeeva — code window](./assets/terminal.svg?v=6)
+![About Sanjeeva — code window](./assets/terminal.svg?v=7)
 
 ## 🛠️ Tech Stack
 
@@ -70,7 +69,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ssksanjeevakumar-8F244E?style=for-the-badge&logo=linkedin&logoColor=FFF6F8)](https://www.linkedin.com/in/ssksanjeevakumar/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ssksanjeevakumar.in-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=FFF6F8)](https://www.ssksanjeevakumar.in)
 [![Instagram](https://img.shields.io/badge/Instagram-@ssksanjeevakumar-B64670?style=for-the-badge&logo=instagram&logoColor=FFF6F8)](https://www.instagram.com/ssksanjeevakumar/)
-[![YouTube](https://img.shields.io/badge/YouTube-@ssk__the__ai-B64670?style=for-the-badge&logo=youtube&logoColor=FFF6F8)](https://www.youtube.com/@ssk_the_ai)
 
 ![Profile footer](./assets/footer.svg?v=7)
 
